@@ -3,7 +3,7 @@ I’m currently working on: AI-powered chatbot systems and scalable full-stack a
 
 
 ## 🌐 Socials:
-[![PORTFOLIO]](https://my-portfolio-nine-smoky-99.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://my-portfolio-nine-smoky-99.vercel.app/)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Payalsoni780) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/payal-soni-25a8232ab) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/32569050) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sonipayal2693@gmail.com) 
 
 # 💻 Tech Stack:
